@@ -1,0 +1,20 @@
+---
+title: "BlueCloud Hackathon 2025 | Challenge 4 "
+subtitle: "Deliverable 1"
+author: "TwinTrack Team"
+date: "Deadline: 2025-09-29, 15:00"
+format: 
+  pdf:
+    include-in-header: header.tex
+fontsize: 11pt
+---
+
+
+| About your team | |
+|-----------------|------------------------------|
+| **Idea name**   | DTO Meets Animal Movement: Mapping Marine Movements in the North Sea |
+| **Team name**   | TwinTrack |
+| **Challenge**   | Challenge 4 - Wild Card: Double up with EDITO! |
+| **Project Summary (250 words max)** | |
+| **Description** | Deliverable Text *to fill out* |
+

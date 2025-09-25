@@ -1,0 +1,20 @@
+% Use sans serif font
+\renewcommand{\familydefault}{\sfdefault}
+
+% Packages
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{geometry}
+
+% Adjust top margin to fit full header image (change 6cm to match your image height)
+\geometry{top=6cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+
+% Insert full-width header image on every page
+\AddToShipoutPictureBG*{%
+  \AtPageUpperLeft{%
+    % Shift image up by its height so it fits fully
+    \raisebox{-5cm}[0pt][0pt]{%
+      \makebox[\paperwidth][c]{\includegraphics[width=\paperwidth]{d1_header.png}}%
+    }%
+  }%
+}
